@@ -19,7 +19,6 @@ ML-Capstone-Project/
 │   ├── confusion_matrix.png
 │   ├── elbow_method.png
 │   └── kmeans_clusters.png
-├── capstone_project.py
 ├── project_report.pdf
 └── README.md
 ```
