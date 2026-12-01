@@ -38,21 +38,15 @@ source venv/bin/activate   # On Windows: venv\Scripts\activate
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 ```
 
-3. Run the Python script from the project folder:
-
-```bash
-python capstone_project.py
-```
-
-The script downloads the dataset, cleans it, saves the raw and cleaned CSV files into `data/`, trains and evaluates all three models, and saves the plots into `results/`.
-
-4. Or open the Jupyter notebook locally:
+3. Open and run the Jupyter notebook locally:
 
 ```bash
 jupyter notebook notebooks/ML_Capstone_Project.ipynb
 ```
 
-5. Or run it directly on Google Colab:
+Running the notebook downloads the dataset, cleans it, saves the raw and cleaned CSV files into `data/`, trains and evaluates all three models, and saves the plots into `results/`.
+
+4. Or run it directly on Google Colab:
    - [Google Colab Notebook](https://colab.research.google.com/drive/1dLed8Gp6-qiy1Tu-hRO1uJt3XIyP57VQ?usp=sharing)
 
 ## Summary of Results
@@ -62,3 +56,7 @@ jupyter notebook notebooks/ML_Capstone_Project.ipynb
 | Regression | Linear Regression | `age` | MSE = 70.565, RMSE = 8.40 years, R² = 0.045 |
 | Classification | Logistic Regression | `target_binary` | Accuracy = 83.61%, Precision = 82.35%, Recall = 87.50% |
 | Clustering | K-Means (K = 2) | Unsupervised | Silhouette Score = 0.237 |
+
+## Final Report
+
+You can read the full project report here: [project_report.pdf](https://github.com/ShazlyYousef/ML-Capstone-Project/blob/main/project_report.pdf)
