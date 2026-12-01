@@ -62,7 +62,3 @@ jupyter notebook notebooks/ML_Capstone_Project.ipynb
 | Regression | Linear Regression | `age` | MSE = 70.565, RMSE = 8.40 years, R² = 0.045 |
 | Classification | Logistic Regression | `target_binary` | Accuracy = 83.61%, Precision = 82.35%, Recall = 87.50% |
 | Clustering | K-Means (K = 2) | Unsupervised | Silhouette Score = 0.237 |
-
-## Final Report
-
-You can read the full project report here: [project\_report.pdf](https://www.google.com/search?q=project_report.pdf)
